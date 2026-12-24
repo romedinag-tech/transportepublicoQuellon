@@ -1,1 +1,1 @@
-{"lineas":{"2":{"tt_med":41.0,"ciclo_med":82.0,"hw_med":15.8,"bunching":2.1,"reg":28.0,"n_hw":25771}},"generado":""}
+{"lineas":{"2":{"tt_med":37.5,"ciclo_med":134.0,"hw_med":14.6,"bunching":4.3,"reg":73.0,"n_hw":6751}},"generado":"2026-05 a 2026-07","meta":{"periodo":"2026-05 a 2026-07","meses":["2026-05","2026-06","2026-07"],"dias":{"L":62,"S":13,"D":17},"dias_apartados":[],"programa_rige":["2026-05-18","2026-12-31"],"limpieza":{"pulsos":475717,"saltos_pct":0.75,"retrocesos_pct":3.61,"al_reves_pct":0.0},"sin_medir":[],"metodo":"viajes y pasadas (kpi_linea.py v2)"}}
